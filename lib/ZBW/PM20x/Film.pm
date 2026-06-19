@@ -223,6 +223,7 @@ sub valid {
     $collection = $2;
     $film_name  = $3;
     $uri        = $FILM_ROOT_URI . $film_id;
+    return 1;
   } else {
     carp("Invalid film id $film_id");
     return;
