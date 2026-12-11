@@ -27,5 +27,8 @@ done
 ./web_make_all.sh
 
 # rebuild filmviewer links
+echo recreating filmviewer links
 ./recreate_filmviewer_links.sh
+
+echo rebuild_all_pages.sh finished
 
